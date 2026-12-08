@@ -4,6 +4,12 @@ on:
   push:
     branches: [ "main" ]
 
+jobs:name: Check Full ZIP
+
+on:
+  push:
+    branches: [ "main" ]
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -12,3 +18,10 @@ jobs:
     - name: List files in ZIP
       run: unzip -l MATHCORE-AI-FULL-STARTER.zip
       
+
+  check:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: List files in ZIP
+      run: unzip -l MATHCORE-AI-
